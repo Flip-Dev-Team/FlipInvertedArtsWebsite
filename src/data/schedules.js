@@ -35,7 +35,7 @@ import zamalek_studio_1 from "../assets/schedules/zamalek_studio_1.webp";
 
 import maadi_1 from "../assets/schedules/maadi_1.webp";
 import maadi_2 from "../assets/schedules/maadi_2.webp";
-import maadi_3 from "../assets/schedules/maadi_3.webp";
+// import maadi_3 from "../assets/schedules/maadi_3.webp";
 
 import zayed_1 from "../assets/schedules/zayed_1.webp";
 // import zayed_2 from "../assets/schedules/zayed_2.webp";
@@ -120,7 +120,7 @@ export const schedules = [
       description: "schedules.maadi.description",
       formDescription: "schedules.maadi.form-description",
       landingImage: `${R2_URL}/landing/landing_maadi.webp`,
-      images: [maadi_2, maadi_3, maadi_1],
+      images: [maadi_2, maadi_1],
       mapLocation:
         "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3456.736334479096!2d31.2709341!3d29.958261800000002!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1458380c4dcb4b71%3A0x158071c9865714ff!2sSteel%20Fitness%20Club%20Egypt!5e0!3m2!1str!2seg!4v1770743876471!5m2!1str!2seg",
       contact: "https://wa.me/201210754286",
